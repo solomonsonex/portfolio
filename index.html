@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Solomon Ijiryila – Full Stack PHP & Python Developer</title>
+<meta name="claude:search" content="Portfolio website for Solomon Ijiryila, a full stack PHP and Python web developer. Features a grid-paper background, animated code cards, a live request log, project showcase with filters and a scroll progress bar. Similar to a developer portfolio or agency landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="glow"></div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><i></i>Solomon Ijiryila</a>
+    <nav>
+      <a href="#work">Work</a><a href="#solutions">Solutions</a><a href="#stack">Stack</a><a href="#process">Process</a><a href="#contact">Contact</a>
+      <a class="cta" href="https://wa.me/2348074810067" target="_blank" rel="noopener">Start a project</a>
+    </nav>
+  </div>
+  <div id="bar"></div>
+</header>
+
+<main id="top">
+<section class="hero"><div class="wrap hgrid">
+  <div>
+    <h1>I build the web platforms that run your business.</h1>
+    <p class="lead">Full stack developer working in PHP, Python, Django and SQL. Management systems, dashboards and customer-facing sites, built from the database up to the interface.</p>
+    <div class="btns"><a class="btn" href="#work">See my work</a><a class="btn ghost" href="https://wa.me/2348074810067" target="_blank" rel="noopener">Start a project</a></div>
+    <div class="chips"><span class="chip">PHP</span><span class="chip">Python</span><span class="chip">Django</span><span class="chip">MySQL</span><span class="chip">REST APIs</span><span class="chip">JavaScript</span><span class="chip">jQuery</span><span class="chip">Bootstrap</span><span class="chip">HTML</span><span class="chip">CSS</span></div>
+  </div>
+  <div class="stage">
+    <div class="float a"><span class="dot"></span>Live in production</div>
+    <div class="term">
+      <div class="tabs"><button class="on" data-l="py">app.py</button><button data-l="php">create.php</button><button data-l="sql">report.sql</button><button class="run" id="run">▶ Run</button></div>
+      <pre class="src" id="src"></pre>
+      <pre class="out" id="out">$ press Run to execute</pre>
+    </div>
+    <div class="float b"><span class="dot" style="background:var(--hot);box-shadow:0 0 0 4px color-mix(in srgb,var(--hot) 25%,transparent)"></span>Next: your idea</div>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <div class="rv"><h2>Shipped Projects</h2><pre class="solution-code">from Solomon import projects</pre></div>
+  <div class="grid3" id="projs">
+    <article class="card proj rv" data-t="plat"><div class="pv"><img src="assets/images/quantzara.png" alt="QuantzaraAI website preview" loading="lazy"></div><div class="pb"><h3><a href="https://quantzaraai.com" target="_blank" rel="noopener">QuantzaraAI</a></h3><p>A live web platform with a public marketing experience and a PHP-powered admin dashboard.</p><div class="tags"><span>PHP</span><span>Dashboard</span><span>Web platform</span></div></div></article>
+    <article class="card proj rv" data-t="site"><div class="pv"><img src="assets/images/doobletech.png" alt="DoobleTech website preview" loading="lazy"></div><div class="pb"><h3><a href="https://doobletech.com/" target="_blank" rel="noopener">DoobleTech</a></h3><p>A responsive technology website built to present services, expertise and a clear route to enquiry.</p><div class="tags"><span>Web design</span><span>Responsive</span><span>Brand site</span></div></div></article>
+    <article class="card proj rv" data-t="site"><div class="pv"><img src="assets/images/emem.png" alt="EmemVisuals website preview" loading="lazy"></div><div class="pb"><h3><a href="https://doobletech.com/emem" target="_blank" rel="noopener">EmemVisuals</a></h3><p>A creative brand website for a digital solutions studio, built with focused layouts and strong visual hierarchy.</p><div class="tags"><span>Brand design</span><span>Bootstrap</span><span>Frontend</span></div></div></article>
+    <article class="card proj rv" data-t="plat"><div class="pv"><img src="assets/images/ingprojex.png" alt="IngProjex website preview" loading="lazy"></div><div class="pb"><h3><a href="https://ingprojex.com/" target="_blank" rel="noopener">IngProjex</a></h3><p>A live web platform designed to present a professional brand and convert visitors into project enquiries.</p><div class="tags"><span>Web platform</span><span>Responsive</span><span>Development</span></div></div></article>
+    <article class="card proj rv" data-t="plat"><div class="pv"><img src="assets/images/pycinenews.png" alt="Pycine News website preview" loading="lazy"></div><div class="pb"><h3><a href="https://pycinenews.com" target="_blank" rel="noopener">Pycine News</a></h3><p>A live blog website delivering news and articles through a clean, readable publishing experience.</p><div class="tags"><span>Blog</span><span>Content</span><span>Web platform</span></div></div></article>
+  </div>
+</div></section>
+
+<section id="solutions"><div class="wrap">
+  <div class="rv"><h2>SOLUTIONS</h2><p class="mut">Practical digital services for businesses that need a reliable partner from first analysis to final launch.</p></div>
+  <pre class="solution-code rv">from solutions import *</pre>
+  <div class="grid3">
+    <article class="card proj rv"><div class="pv"><span class="d"></span><span class="d"></span><span class="d"></span> hosting.py<code>server.deploy(domain)</code><code>status: "online"</code></div><div class="pb"><h3>Web Hosting</h3><p>Dependable hosting setup and support to keep your website available, secure and ready to grow.</p><div class="tags"><span>Hosting</span><span>Security</span><span>Support</span></div></div></article>
+    <article class="card proj rv"><div class="pv"><span class="d"></span><span class="d"></span><span class="d"></span> email.py<code>Mailbox.create(domain)</code><code>accounts: "team-ready"</code></div><div class="pb"><h3>Email Accounts</h3><p>Professional business email accounts configured for your domain, team and everyday workflow.</p><div class="tags"><span>Business email</span><span>Domain setup</span><span>Accounts</span></div></div></article>
+    <article class="card proj rv"><div class="pv"><span class="d"></span><span class="d"></span><span class="d"></span> training.py<code>Student.learn(web_design)</code><code>Student.learn(programming)</code></div><div class="pb"><h3>Digital Skills Training</h3><p>Hands-on training in web design and programming, from HTML, CSS and responsive layouts to practical application development.</p><div class="tags"><span>Web design</span><span>Programming</span><span>Hands-on</span></div></div></article>
+    <article class="card proj rv"><div class="pv"><span class="d"></span><span class="d"></span><span class="d"></span> project.py<code>scope.analyse(requirements)</code><code>delivery.track(progress)</code></div><div class="pb"><h3>Project Analysis & Management</h3><p>Requirements analysis, planning and delivery management that keep projects focused and on track.</p><div class="tags"><span>Analysis</span><span>Planning</span><span>Management</span></div></div></article>
+    <article class="card proj rv"><div class="pv"><span class="d"></span><span class="d"></span><span class="d"></span> website.py<code>Design.build(brief)</code><code>site.deploy(responsive=True)</code></div><div class="pb"><h3>Web Design & Development</h3><p>Responsive websites and web applications designed and built around your goals, users and content.</p><div class="tags"><span>Web design</span><span>Development</span><span>Responsive</span></div></div></article>
+  </div>
+</div></section>
+
+<section id="stack"><div class="wrap">
+  <div class="rv"><h2>One developer, the whole stack</h2>
+  <div class="grid3">
+    <div class="card rv"><h3>PHP backends</h3><p>Secure, structured server code: auth, roles, CRUD modules, REST endpoints and admin dashboards.</p><div class="meter"><i data-w="94"></i></div><div class="lbl"><span>Core strength</span><span>94%</span></div></div>
+    <div class="card rv"><h3>Python & Django</h3><p>Automation, data handling and Django applications with structured service logic.</p><div class="meter"><i data-w="82"></i></div><div class="lbl"><span>Daily use</span><span>82%</span></div></div>
+    <div class="card rv"><h3>SQL and data design</h3><p>Normalised schemas, joins that stay fast and reports your team can actually read.</p><div class="meter"><i data-w="90"></i></div><div class="lbl"><span>Architecture</span><span>90%</span></div></div>
+    <div class="card rv"><h3>HTML, CSS & Bootstrap</h3><p>Responsive, accessible interfaces using HTML, CSS, Bootstrap and jQuery with careful type, spacing and motion.</p><div class="meter"><i data-w="88"></i></div><div class="lbl"><span>Interface</span><span>88%</span></div></div>
+  </div>
+  <div class="split">
+    <div class="log rv" id="log" aria-label="Simulated request log"></div>
+    <div class="card rv"><h3>What that looks like</h3><p>Every build is delivered end to end, with one person owning the whole result.</p>
+      <div class="stat" style="margin-top:28px"><div><strong data-n="5">0</strong>platforms featured</div><div><strong data-n="3">0</strong>core languages</div><div><strong data-n="1">0</strong>owner, start to finish</div></div></div>
+  </div>
+</div></section>
+
+<section id="process"><div class="wrap">
+  <div class="rv"><h2>How a project runs</h2><p class="mut">Five steps, in this order, every time.</p></div>
+  <div class="tl" id="tl"><div class="fill" id="fill"></div>
+    <div class="st"><h3>Scope the problem</h3><p>We agree what the system must do, who uses it and what done looks like.</p></div>
+    <div class="st"><h3>Model the data</h3><p>Tables and relationships first. A clean schema saves weeks later.</p></div>
+    <div class="st"><h3>Build the back end</h3><p>PHP or Python services, validated inputs, tested endpoints and secure sessions.</p></div>
+    <div class="st"><h3>Design the interface</h3><p>Responsive screens that make the work obvious on a phone or a desktop.</p></div>
+    <div class="st"><h3>Ship and support</h3><p>Deploy, watch it run and keep improving it as your needs grow.</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="cbox rv">
+  <div><h2>Have something to build?</h2><p>Tell me what the system needs to do. I’ll reply with a plan, a stack and a timeline.</p><p><a href="tel:+2348074810067">Phone: 08074810067</a></p><p><a href="mailto:sonex2316@gmail.com">Email: sonex2316@gmail.com</a></p></div>
+  <form id="contact-form">
+    <input id="nm" name="name" placeholder="Your name" aria-label="Your name" required>
+    <input id="em" name="email" type="email" placeholder="Your email" aria-label="Your email" required>
+    <input id="pn" name="phone" type="tel" placeholder="Your phone number" aria-label="Your phone number" required>
+    <textarea id="ms" name="details" rows="4" placeholder="What are you building?" aria-label="Project details" required></textarea>
+    <button class="btn" type="submit">Send on WhatsApp</button>
+  </form>
+</div></div></section>
+</main>
+<footer><div class="wrap"><span> &copy; 2026 Solomon Ijiryila</span><a href="#top" style="color:inherit">Back to top</a></div></footer>
+
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>
